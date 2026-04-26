@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome%20My%20Profile!&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome%20to%20My%20Profile!&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=ffffff" />
 </div>
 
 <div align="center">
@@ -23,6 +23,10 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB/Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
+#### AI Coding Tools
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 #### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
@@ -42,12 +46,13 @@
 
 ---
 
-### 🎯 Current Focus
+### 🎯 Skill / Current Focus
 
-- 🔭 Working on innovative web applications
-- 🌱 Learning advanced system design and architecture
-- 👯 Looking to collaborate on open source projects
-- 💡 Exploring AI/ML integration in web development
+- Working on innovative web applications
+- Learning advanced system design and architecture
+- Looking to collaborate on open source projects
+- Exploring AI/ML integration in web development
+- Designing aircraft control systems
 
 ---
 
